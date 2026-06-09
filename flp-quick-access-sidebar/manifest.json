@@ -1,0 +1,44 @@
+{
+    "_version": "1.21.0",
+
+    "sap.app": {
+        "id": "com.example.quickAccessSidebar",
+        "type": "component",
+        "i18n": "i18n/i18n.properties",
+        "title": "Quick-Access Sidebar",
+        "description": "FLP Plugin that adds a toggleable Quick-Access Sidebar to the shell header",
+        "applicationVersion": {
+            "version": "1.0.0"
+        }
+    },
+
+    "sap.ui": {
+        "technology": "UI5",
+        "deviceTypes": {
+            "desktop": true,
+            "tablet":  true,
+            "phone":   false
+        }
+    },
+
+    "sap.ui5": {
+        "rootView": null,
+        "dependencies": {
+            "minUI5Version": "1.71.0",
+            "libs": {
+                "sap.ui.core": {},
+                "sap.m":       {},
+                "sap.ushell":  {}
+            }
+        },
+        "componentUsages": {},
+        "contentDensities": {
+            "compact":  true,
+            "cozy":     true
+        }
+    },
+
+    "sap.flp": {
+        "type": "plugin"
+    }
+}

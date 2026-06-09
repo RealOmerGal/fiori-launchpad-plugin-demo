@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>FLP Sandbox – Quick-Access Sidebar</title>
+
+    <!--
+        1. Configure the FLP sandbox before any SAPUI5 bootstrap.
+           bootstrapPlugins registers our component as a shell plugin
+           so it is instantiated automatically when the shell starts.
+    -->
+    <script>
+        window["sap-ushell-config"] = {
+            defaultRenderer: "fiori2",
+            bootstrapPlugins: {
+                "QuickAccessSidebar": {
+                    component: "com.example.quickAccessSidebar",
+                    url: ".."   // component root is one level up from /test/
+                }
+            },
+            services: {
+                NavTargetResolution: {
+                    config: {
+                        allowTestUrlComponentConfig: true
+                    }
+                }
+            }
+        };
+    </script>
+
+    <!-- 2. FLP sandbox shell bootstrap (must come before sap-ui-core) -->
+    <script src="/resources/sap/ushell/bootstrap/sandbox.js"></script>
+
+    <!-- 3. SAPUI5 core bootstrap -->
+    <script id="sap-ui-bootstrap"
+            src="/resources/sap-ui-core.js"
+            data-sap-ui-libs="sap.m,sap.ui.core,sap.ushell"
+            data-sap-ui-theme="sap_horizon"
+            data-sap-ui-compat-version="edge"
+            data-sap-ui-frame-options="allow"
+            data-sap-ui-async="true"
+            data-sap-ui-resource-roots='{"com.example.quickAccessSidebar": ".."}'>
+    </script>
+</head>
+<body class="sapUiBody" id="content"></body>
+</html>

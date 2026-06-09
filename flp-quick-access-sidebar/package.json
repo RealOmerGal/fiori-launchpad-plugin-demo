@@ -1,0 +1,14 @@
+{
+    "name": "flp-quick-access-sidebar",
+    "version": "1.0.0",
+    "description": "FLP Plugin – Quick-Access Sidebar for the SAP Fiori Launchpad",
+    "scripts": {
+        "start": "ui5 serve --open test/flpSandbox.html",
+        "build": "ui5 build --clean-dest",
+        "deploy": "ui5 build --config ui5-deploy.yaml --clean-dest"
+    },
+    "devDependencies": {
+        "@ui5/cli": "^3.9.0",
+        "@sap/ux-ui5-tooling": "^1.15.0"
+    }
+}
